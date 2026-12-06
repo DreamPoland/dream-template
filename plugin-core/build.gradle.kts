@@ -23,25 +23,25 @@ dependencies {
     compileOnly("org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT")
 
     // -- dream-platform --
-    implementation("cc.dreamcode.platform:bukkit:2.0.2")
-    //implementation("cc.dreamcode.platform:bukkit-hook:2.0.2")
-    implementation("cc.dreamcode.platform:bukkit-config:2.0.2")
-    implementation("cc.dreamcode.platform:dream-command:2.0.2")
-    implementation("cc.dreamcode.platform:persistence:2.0.2")
+    implementation("cc.dreamcode.platform:bukkit:2.0.3")
+    //implementation("cc.dreamcode.platform:bukkit-hook:2.0.3")
+    implementation("cc.dreamcode.platform:bukkit-config:2.0.3")
+    implementation("cc.dreamcode.platform:dream-command:2.0.3")
+    implementation("cc.dreamcode.platform:persistence:2.0.3")
 
     // -- dream-utilties --
-    implementation("cc.dreamcode:utilities-adventure:2.0.2")
+    implementation("cc.dreamcode:utilities-adventure:2.0.3")
 
     // -- dream-notice --
-    implementation("cc.dreamcode.notice:bukkit:2.0.9")
-    implementation("cc.dreamcode.notice:bukkit-serializer:2.0.9")
+    implementation("cc.dreamcode.notice:bukkit:2.0.10")
+    implementation("cc.dreamcode.notice:bukkit-serializer:2.0.10")
 
     // -- dream-command --
-    implementation("cc.dreamcode.command:bukkit:2.4.1")
+    implementation("cc.dreamcode.command:bukkit:2.4.2")
 
     // -- dream-menu --
-    implementation("cc.dreamcode.menu:bukkit:2.0.2")
-    implementation("cc.dreamcode.menu:bukkit-serializer:2.0.2")
+    implementation("cc.dreamcode.menu:bukkit:2.0.3")
+    implementation("cc.dreamcode.menu:bukkit-serializer:2.0.3")
 
     // -- tasker (easy sync/async scheduler) --
     implementation("eu.okaeri:okaeri-tasker-bukkit:3.0.3-beta.2")
